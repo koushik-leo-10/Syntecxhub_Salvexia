@@ -1,0 +1,6 @@
+{
+  "name": "Salvexia",
+  "description": "Beginner-friendly machine learning platform for salary prediction regression modeling, performance evaluation, and reproducible Python code generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
